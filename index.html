@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Particule-nombre</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <aside class="panel">
+      <h1>Particule-nombre</h1>
+      <p class="intro">Des nombres se déplacent, s’attirent, se lient ou se fragmentent selon leur énergie et leurs compatibilités mathématiques.</p>
+
+      <section class="control">
+        <label for="energy">Énergie globale</label>
+        <input id="energy" type="range" min="0" max="100" value="52" />
+        <div class="meter"><span id="energyFill"></span></div>
+        <strong id="energyValue">52</strong>
+      </section>
+
+      <section class="buttons">
+        <button id="addParticle">Ajouter une particule</button>
+        <button id="pulse">Impulsion</button>
+        <button id="reset">Réinitialiser</button>
+      </section>
+
+      <section class="legend">
+        <h2>Règles</h2>
+        <p><b>π + τ</b> : lien fort car τ = 2π</p>
+        <p><b>Fibonacci</b> : affinité de suite</p>
+        <p><b>Parfaits</b> : 6, 28, 496</p>
+        <p><b>Énergie haute</b> : fragmentation en chiffres</p>
+        <p><b>Énergie basse</b> : perte de structure</p>
+      </section>
+
+      <section class="stats">
+        <h2>État</h2>
+        <p>Particules : <span id="particleCount">0</span></p>
+        <p>Liaisons : <span id="bondCount">0</span></p>
+        <p>Molécules : <span id="moleculeCount">0</span></p>
+      </section>
+    </aside>
+
+    <section class="world-wrap">
+      <canvas id="world"></canvas>
+      <div id="toast" class="toast"></div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
