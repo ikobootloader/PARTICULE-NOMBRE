@@ -273,7 +273,7 @@ Projet personnel éducatif et expérimental.
 
 ## Auteur
 
-Développé avec expertise en JavaScript, physique des particules et visualisation de données.
+Frédérick MURAT - MIT - 2026
 
 ---
 
